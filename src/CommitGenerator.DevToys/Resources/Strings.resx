@@ -1,0 +1,528 @@
+<?xml version="1.0" encoding="utf-8"?>
+<root>
+  <resheader name="resmimetype">
+    <value>text/microsoft-resx</value>
+  </resheader>
+  <resheader name="version">
+    <value>2.0</value>
+  </resheader>
+  <resheader name="reader">
+    <value>System.Resources.ResXResourceReader, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+  </resheader>
+  <resheader name="writer">
+    <value>System.Resources.ResXResourceWriter, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+  </resheader>
+  <data name="ShortDisplayTitle" xml:space="preserve">
+    <value>Git Commit</value>
+  </data>
+  <data name="LongDisplayTitle" xml:space="preserve">
+    <value>Commit message generator (Conventional Commits + Gitmoji)</value>
+  </data>
+  <data name="Description" xml:space="preserve">
+    <value>Compose a Conventional Commits compliant commit message, with a gitmoji matching the type and the project name in brackets.</value>
+  </data>
+  <data name="AccessibleName" xml:space="preserve">
+    <value>Git commit message generator</value>
+  </data>
+  <data name="SearchKeywords" xml:space="preserve">
+    <value>git commit message conventional commits gitmoji emoji feat fix chore project changelog semver</value>
+  </data>
+  <data name="Options_Title" xml:space="preserve">
+    <value>Message options</value>
+  </data>
+  <data name="Options_Description" xml:space="preserve">
+    <value>Project name, gitmoji and position of each element in the header.</value>
+  </data>
+  <data name="Opt_Project_Title" xml:space="preserve">
+    <value>Add the project name</value>
+  </data>
+  <data name="Opt_Project_Description" xml:space="preserve">
+    <value>Inserts “[Project]” in the commit header.</value>
+  </data>
+  <data name="Opt_ProjectPlacement_Title" xml:space="preserve">
+    <value>Project position</value>
+  </data>
+  <data name="Opt_ProjectPlacement_BeforeType" xml:space="preserve">
+    <value>At the start: [Project] feat: …</value>
+  </data>
+  <data name="Opt_ProjectPlacement_AfterColon" xml:space="preserve">
+    <value>After the colon: feat: [Project] …</value>
+  </data>
+  <data name="Opt_Remember_Title" xml:space="preserve">
+    <value>Remember the project when copying</value>
+  </data>
+  <data name="Opt_Remember_Description" xml:space="preserve">
+    <value>Automatically adds the project to the list when you copy the message.</value>
+  </data>
+  <data name="Opt_Gitmoji_Title" xml:space="preserve">
+    <value>Add a gitmoji</value>
+  </data>
+  <data name="Opt_Gitmoji_Description" xml:space="preserve">
+    <value>Emoji picked automatically from the type (can be changed). See gitmoji.dev.</value>
+  </data>
+  <data name="Opt_EmojiStyle_Title" xml:space="preserve">
+    <value>Gitmoji format</value>
+  </data>
+  <data name="Opt_EmojiStyle_Unicode" xml:space="preserve">
+    <value>Unicode emoji: ✨</value>
+  </data>
+  <data name="Opt_EmojiStyle_Shortcode" xml:space="preserve">
+    <value>Shortcode: :sparkles:</value>
+  </data>
+  <data name="Opt_EmojiPlacement_Title" xml:space="preserve">
+    <value>Gitmoji position</value>
+  </data>
+  <data name="Opt_EmojiPlacement_Description" xml:space="preserve">
+    <value>“After the colon” keeps a 100% Conventional Commits header (commitlint).</value>
+  </data>
+  <data name="Opt_EmojiPlacement_BeforeType" xml:space="preserve">
+    <value>At the start: ✨ feat: …</value>
+  </data>
+  <data name="Opt_EmojiPlacement_AfterColon" xml:space="preserve">
+    <value>After the colon: feat: ✨ …</value>
+  </data>
+  <data name="Project_Title" xml:space="preserve">
+    <value>Project</value>
+  </data>
+  <data name="Project_Menu" xml:space="preserve">
+    <value>Projects</value>
+  </data>
+  <data name="Project_Save" xml:space="preserve">
+    <value>Remember</value>
+  </data>
+  <data name="Project_Delete" xml:space="preserve">
+    <value>Forget</value>
+  </data>
+  <data name="Project_None" xml:space="preserve">
+    <value>(no saved project)</value>
+  </data>
+  <data name="Type_Title" xml:space="preserve">
+    <value>Commit type</value>
+  </data>
+  <data name="Gitmoji_Title" xml:space="preserve">
+    <value>Gitmoji</value>
+  </data>
+  <data name="Gitmoji_Description" xml:space="preserve">
+    <value>Suggested from the type; pick another one if needed.</value>
+  </data>
+  <data name="Scope_Title" xml:space="preserve">
+    <value>Scope — optional, e.g. api, ui, auth</value>
+  </data>
+  <data name="Description_Title" xml:space="preserve">
+    <value>Description — short, imperative, no trailing period</value>
+  </data>
+  <data name="Breaking_Title" xml:space="preserve">
+    <value>Breaking change</value>
+  </data>
+  <data name="Breaking_Description" xml:space="preserve">
+    <value>Adds “!” after the type, e.g. feat(api)!: …</value>
+  </data>
+  <data name="Breaking_On" xml:space="preserve">
+    <value>Yes</value>
+  </data>
+  <data name="Breaking_Off" xml:space="preserve">
+    <value>No</value>
+  </data>
+  <data name="BreakingText_Title" xml:space="preserve">
+    <value>Breaking change description (“BREAKING CHANGE:” footer)</value>
+  </data>
+  <data name="Body_Title" xml:space="preserve">
+    <value>Body — optional: the why and the how</value>
+  </data>
+  <data name="Footer_Title" xml:space="preserve">
+    <value>Footer — optional, e.g. Closes #123, Refs: #45, Co-authored-by: …</value>
+  </data>
+  <data name="Warnings_Title" xml:space="preserve">
+    <value>To check</value>
+  </data>
+  <data name="Output_Title" xml:space="preserve">
+    <value>Commit message  ·  header: {0}/{1} characters</value>
+  </data>
+  <data name="Copy_Message" xml:space="preserve">
+    <value>Copy message</value>
+  </data>
+  <data name="Copy_Command" xml:space="preserve">
+    <value>Git command</value>
+  </data>
+  <data name="Copy_Bash" xml:space="preserve">
+    <value>Copy for Bash / Git Bash / zsh</value>
+  </data>
+  <data name="Copy_PowerShell" xml:space="preserve">
+    <value>Copy for PowerShell</value>
+  </data>
+  <data name="Reset" xml:space="preserve">
+    <value>New</value>
+  </data>
+  <data name="Notice_NoProjectToSave_Title" xml:space="preserve">
+    <value>No project to remember</value>
+  </data>
+  <data name="Notice_NoProjectToSave_Description" xml:space="preserve">
+    <value>Enter a project name first.</value>
+  </data>
+  <data name="Notice_ProjectSaved" xml:space="preserve">
+    <value>Project remembered</value>
+  </data>
+  <data name="Notice_ProjectAlreadySaved" xml:space="preserve">
+    <value>Project already in the list</value>
+  </data>
+  <data name="Notice_ProjectForgotten" xml:space="preserve">
+    <value>Project removed from the list</value>
+  </data>
+  <data name="Notice_ProjectNotInList" xml:space="preserve">
+    <value>Project not in the list</value>
+  </data>
+  <data name="Notice_NoProjectEntered" xml:space="preserve">
+    <value>No project entered.</value>
+  </data>
+  <data name="Notice_Incomplete_Title" xml:space="preserve">
+    <value>Incomplete message</value>
+  </data>
+  <data name="Notice_MessageCopied" xml:space="preserve">
+    <value>Message copied to the clipboard</value>
+  </data>
+  <data name="Notice_CommandCopied" xml:space="preserve">
+    <value>Command copied to the clipboard</value>
+  </data>
+  <data name="Notice_CopyFailed" xml:space="preserve">
+    <value>Unable to access the clipboard</value>
+  </data>
+  <data name="Warning_DescriptionMissing" xml:space="preserve">
+    <value>The description is required.</value>
+  </data>
+  <data name="Warning_DescriptionTrailingPeriod" xml:space="preserve">
+    <value>Avoid a trailing period in the description.</value>
+  </data>
+  <data name="Warning_DescriptionStartsUppercase" xml:space="preserve">
+    <value>By convention the description starts with a lowercase letter (e.g. “add…”).</value>
+  </data>
+  <data name="Warning_ScopeWhitespace" xml:space="preserve">
+    <value>The scope must not contain whitespace.</value>
+  </data>
+  <data name="Warning_ScopeInvalidCharacters" xml:space="preserve">
+    <value>The scope must not contain “(”, “)” or “:”.</value>
+  </data>
+  <data name="Warning_ProjectBrackets" xml:space="preserve">
+    <value>The project name must not contain brackets.</value>
+  </data>
+  <data name="Warning_HeaderTooLong" xml:space="preserve">
+    <value>The header is {0} characters long: commitlint rejects it beyond {1}.</value>
+  </data>
+  <data name="Warning_HeaderLong" xml:space="preserve">
+    <value>The header is {0} characters long ({1} maximum recommended).</value>
+  </data>
+  <data name="Warning_BreakingWithoutDescription" xml:space="preserve">
+    <value>Breaking change: describe it to generate the “BREAKING CHANGE: …” footer (optional with “!”).</value>
+  </data>
+  <data name="Cli_Description" xml:space="preserve">
+    <value>Generates a Conventional Commits message, with an optional gitmoji and project name.</value>
+  </data>
+  <data name="Cli_Option_Type" xml:space="preserve">
+    <value>Commit type: feat, fix, docs, style, refactor, perf, test, build, ci, chore or revert (default: feat).</value>
+  </data>
+  <data name="Cli_Option_Scope" xml:space="preserve">
+    <value>Optional scope, e.g. api.</value>
+  </data>
+  <data name="Cli_Option_Description" xml:space="preserve">
+    <value>Short description of the change (required).</value>
+  </data>
+  <data name="Cli_Option_Body" xml:space="preserve">
+    <value>Optional body: the why and the how.</value>
+  </data>
+  <data name="Cli_Option_Footer" xml:space="preserve">
+    <value>Optional footer, e.g. "Closes #123".</value>
+  </data>
+  <data name="Cli_Option_Breaking" xml:space="preserve">
+    <value>Marks the commit as a breaking change (adds “!”).</value>
+  </data>
+  <data name="Cli_Option_BreakingDescription" xml:space="preserve">
+    <value>Description of the breaking change (“BREAKING CHANGE:” footer).</value>
+  </data>
+  <data name="Cli_Option_Project" xml:space="preserve">
+    <value>Optional project name, written as [Project].</value>
+  </data>
+  <data name="Cli_Option_ProjectPlacement" xml:space="preserve">
+    <value>Project position: BeforeType or AfterColon (default: BeforeType).</value>
+  </data>
+  <data name="Cli_Option_Gitmoji" xml:space="preserve">
+    <value>Gitmoji: auto (from the type), none, or a shortcode such as :sparkles: (default: auto).</value>
+  </data>
+  <data name="Cli_Option_EmojiStyle" xml:space="preserve">
+    <value>Gitmoji format: Unicode or Shortcode (default: Unicode).</value>
+  </data>
+  <data name="Cli_Option_EmojiPlacement" xml:space="preserve">
+    <value>Gitmoji position: BeforeType or AfterColon (default: BeforeType).</value>
+  </data>
+  <data name="Cli_Option_GitCommand" xml:space="preserve">
+    <value>Prints a ready-to-run git commit command for the given shell (Bash or PowerShell) instead of the message.</value>
+  </data>
+  <data name="Cli_Error_UnknownType" xml:space="preserve">
+    <value>Unknown commit type “{0}”. Expected one of: {1}.</value>
+  </data>
+  <data name="Cli_Error_UnknownGitmoji" xml:space="preserve">
+    <value>Unknown gitmoji “{0}”. Use a shortcode such as :sparkles:, “auto” or “none”.</value>
+  </data>
+  <data name="Cli_Error_InvalidValue" xml:space="preserve">
+    <value>Invalid value “{0}” for option --{1}. Expected one of: {2}.</value>
+  </data>
+  <data name="Cli_Warning" xml:space="preserve">
+    <value>Warning: {0}</value>
+  </data>
+  <data name="CommitType_feat" xml:space="preserve">
+    <value>New feature</value>
+  </data>
+  <data name="CommitType_fix" xml:space="preserve">
+    <value>Bug fix</value>
+  </data>
+  <data name="CommitType_docs" xml:space="preserve">
+    <value>Documentation only</value>
+  </data>
+  <data name="CommitType_style" xml:space="preserve">
+    <value>Formatting, no code change (whitespace, formatting…)</value>
+  </data>
+  <data name="CommitType_refactor" xml:space="preserve">
+    <value>Refactoring (neither a fix nor a feature)</value>
+  </data>
+  <data name="CommitType_perf" xml:space="preserve">
+    <value>Performance improvement</value>
+  </data>
+  <data name="CommitType_test" xml:space="preserve">
+    <value>Adding or fixing tests</value>
+  </data>
+  <data name="CommitType_build" xml:space="preserve">
+    <value>Build system or external dependencies</value>
+  </data>
+  <data name="CommitType_ci" xml:space="preserve">
+    <value>Continuous integration configuration</value>
+  </data>
+  <data name="CommitType_chore" xml:space="preserve">
+    <value>Miscellaneous tasks (configuration, tooling…)</value>
+  </data>
+  <data name="CommitType_revert" xml:space="preserve">
+    <value>Reverts a previous commit</value>
+  </data>
+  <data name="Gitmoji_sparkles" xml:space="preserve">
+    <value>Introduce new features</value>
+  </data>
+  <data name="Gitmoji_bug" xml:space="preserve">
+    <value>Fix a bug</value>
+  </data>
+  <data name="Gitmoji_ambulance" xml:space="preserve">
+    <value>Critical hotfix</value>
+  </data>
+  <data name="Gitmoji_adhesive_bandage" xml:space="preserve">
+    <value>Simple fix for a non-critical issue</value>
+  </data>
+  <data name="Gitmoji_memo" xml:space="preserve">
+    <value>Add or update documentation</value>
+  </data>
+  <data name="Gitmoji_art" xml:space="preserve">
+    <value>Improve structure / format of the code</value>
+  </data>
+  <data name="Gitmoji_recycle" xml:space="preserve">
+    <value>Refactor code</value>
+  </data>
+  <data name="Gitmoji_zap" xml:space="preserve">
+    <value>Improve performance</value>
+  </data>
+  <data name="Gitmoji_white_check_mark" xml:space="preserve">
+    <value>Add, update, or pass tests</value>
+  </data>
+  <data name="Gitmoji_test_tube" xml:space="preserve">
+    <value>Add a failing test</value>
+  </data>
+  <data name="Gitmoji_package" xml:space="preserve">
+    <value>Add or update compiled files or packages</value>
+  </data>
+  <data name="Gitmoji_construction_worker" xml:space="preserve">
+    <value>Add or update CI build system</value>
+  </data>
+  <data name="Gitmoji_green_heart" xml:space="preserve">
+    <value>Fix CI build</value>
+  </data>
+  <data name="Gitmoji_wrench" xml:space="preserve">
+    <value>Add or update configuration files</value>
+  </data>
+  <data name="Gitmoji_hammer" xml:space="preserve">
+    <value>Add or update development scripts</value>
+  </data>
+  <data name="Gitmoji_rewind" xml:space="preserve">
+    <value>Revert changes</value>
+  </data>
+  <data name="Gitmoji_fire" xml:space="preserve">
+    <value>Remove code or files</value>
+  </data>
+  <data name="Gitmoji_rocket" xml:space="preserve">
+    <value>Deploy stuff</value>
+  </data>
+  <data name="Gitmoji_lipstick" xml:space="preserve">
+    <value>Add or update the UI and style files</value>
+  </data>
+  <data name="Gitmoji_tada" xml:space="preserve">
+    <value>Begin a project</value>
+  </data>
+  <data name="Gitmoji_lock" xml:space="preserve">
+    <value>Fix security or privacy issues</value>
+  </data>
+  <data name="Gitmoji_closed_lock_with_key" xml:space="preserve">
+    <value>Add or update secrets</value>
+  </data>
+  <data name="Gitmoji_bookmark" xml:space="preserve">
+    <value>Release / Version tags</value>
+  </data>
+  <data name="Gitmoji_rotating_light" xml:space="preserve">
+    <value>Fix compiler / linter warnings</value>
+  </data>
+  <data name="Gitmoji_construction" xml:space="preserve">
+    <value>Work in progress</value>
+  </data>
+  <data name="Gitmoji_arrow_down" xml:space="preserve">
+    <value>Downgrade dependencies</value>
+  </data>
+  <data name="Gitmoji_arrow_up" xml:space="preserve">
+    <value>Upgrade dependencies</value>
+  </data>
+  <data name="Gitmoji_pushpin" xml:space="preserve">
+    <value>Pin dependencies to specific versions</value>
+  </data>
+  <data name="Gitmoji_chart_with_upwards_trend" xml:space="preserve">
+    <value>Add or update analytics or track code</value>
+  </data>
+  <data name="Gitmoji_heavy_plus_sign" xml:space="preserve">
+    <value>Add a dependency</value>
+  </data>
+  <data name="Gitmoji_heavy_minus_sign" xml:space="preserve">
+    <value>Remove a dependency</value>
+  </data>
+  <data name="Gitmoji_globe_with_meridians" xml:space="preserve">
+    <value>Internationalization and localization</value>
+  </data>
+  <data name="Gitmoji_pencil2" xml:space="preserve">
+    <value>Fix typos</value>
+  </data>
+  <data name="Gitmoji_poop" xml:space="preserve">
+    <value>Write bad code that needs to be improved</value>
+  </data>
+  <data name="Gitmoji_twisted_rightwards_arrows" xml:space="preserve">
+    <value>Merge branches</value>
+  </data>
+  <data name="Gitmoji_alien" xml:space="preserve">
+    <value>Update code due to external API changes</value>
+  </data>
+  <data name="Gitmoji_truck" xml:space="preserve">
+    <value>Move or rename resources</value>
+  </data>
+  <data name="Gitmoji_page_facing_up" xml:space="preserve">
+    <value>Add or update license</value>
+  </data>
+  <data name="Gitmoji_boom" xml:space="preserve">
+    <value>Introduce breaking changes</value>
+  </data>
+  <data name="Gitmoji_bento" xml:space="preserve">
+    <value>Add or update assets</value>
+  </data>
+  <data name="Gitmoji_wheelchair" xml:space="preserve">
+    <value>Improve accessibility</value>
+  </data>
+  <data name="Gitmoji_bulb" xml:space="preserve">
+    <value>Add or update comments in source code</value>
+  </data>
+  <data name="Gitmoji_beers" xml:space="preserve">
+    <value>Write code drunkenly</value>
+  </data>
+  <data name="Gitmoji_speech_balloon" xml:space="preserve">
+    <value>Add or update text and literals</value>
+  </data>
+  <data name="Gitmoji_card_file_box" xml:space="preserve">
+    <value>Perform database related changes</value>
+  </data>
+  <data name="Gitmoji_loud_sound" xml:space="preserve">
+    <value>Add or update logs</value>
+  </data>
+  <data name="Gitmoji_mute" xml:space="preserve">
+    <value>Remove logs</value>
+  </data>
+  <data name="Gitmoji_busts_in_silhouette" xml:space="preserve">
+    <value>Add or update contributor(s)</value>
+  </data>
+  <data name="Gitmoji_children_crossing" xml:space="preserve">
+    <value>Improve user experience / usability</value>
+  </data>
+  <data name="Gitmoji_building_construction" xml:space="preserve">
+    <value>Make architectural changes</value>
+  </data>
+  <data name="Gitmoji_iphone" xml:space="preserve">
+    <value>Work on responsive design</value>
+  </data>
+  <data name="Gitmoji_clown_face" xml:space="preserve">
+    <value>Mock things</value>
+  </data>
+  <data name="Gitmoji_egg" xml:space="preserve">
+    <value>Add or update an easter egg</value>
+  </data>
+  <data name="Gitmoji_see_no_evil" xml:space="preserve">
+    <value>Add or update a .gitignore file</value>
+  </data>
+  <data name="Gitmoji_camera_flash" xml:space="preserve">
+    <value>Add or update snapshots</value>
+  </data>
+  <data name="Gitmoji_alembic" xml:space="preserve">
+    <value>Perform experiments</value>
+  </data>
+  <data name="Gitmoji_mag" xml:space="preserve">
+    <value>Improve SEO</value>
+  </data>
+  <data name="Gitmoji_label" xml:space="preserve">
+    <value>Add or update types</value>
+  </data>
+  <data name="Gitmoji_seedling" xml:space="preserve">
+    <value>Add or update seed files</value>
+  </data>
+  <data name="Gitmoji_triangular_flag_on_post" xml:space="preserve">
+    <value>Add, update, or remove feature flags</value>
+  </data>
+  <data name="Gitmoji_goal_net" xml:space="preserve">
+    <value>Catch errors</value>
+  </data>
+  <data name="Gitmoji_dizzy" xml:space="preserve">
+    <value>Add or update animations and transitions</value>
+  </data>
+  <data name="Gitmoji_wastebasket" xml:space="preserve">
+    <value>Deprecate code that needs to be cleaned up</value>
+  </data>
+  <data name="Gitmoji_passport_control" xml:space="preserve">
+    <value>Work on code related to authorization, roles and permissions</value>
+  </data>
+  <data name="Gitmoji_monocle_face" xml:space="preserve">
+    <value>Data exploration / inspection</value>
+  </data>
+  <data name="Gitmoji_coffin" xml:space="preserve">
+    <value>Remove dead code</value>
+  </data>
+  <data name="Gitmoji_necktie" xml:space="preserve">
+    <value>Add or update business logic</value>
+  </data>
+  <data name="Gitmoji_stethoscope" xml:space="preserve">
+    <value>Add or update healthcheck</value>
+  </data>
+  <data name="Gitmoji_bricks" xml:space="preserve">
+    <value>Infrastructure related changes</value>
+  </data>
+  <data name="Gitmoji_technologist" xml:space="preserve">
+    <value>Improve developer experience</value>
+  </data>
+  <data name="Gitmoji_money_with_wings" xml:space="preserve">
+    <value>Add sponsorships or money related infrastructure</value>
+  </data>
+  <data name="Gitmoji_thread" xml:space="preserve">
+    <value>Add or update code related to multithreading or concurrency</value>
+  </data>
+  <data name="Gitmoji_safety_vest" xml:space="preserve">
+    <value>Add or update code related to validation</value>
+  </data>
+  <data name="Gitmoji_airplane" xml:space="preserve">
+    <value>Improve offline support</value>
+  </data>
+  <data name="Gitmoji_t_rex" xml:space="preserve">
+    <value>Code that adds backwards compatibility</value>
+  </data>
+</root>

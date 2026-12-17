@@ -7,8 +7,19 @@
             "type": "process",
             "args": [
                 "clean",
-                "${workspaceFolder}"
+                "${workspaceFolder}/CommitGenerator.DevToys.sln"
             ],
+            "problemMatcher": "$msCompile"
+        },
+        {
+            "label": "test",
+            "command": "dotnet",
+            "type": "process",
+            "args": [
+                "test",
+                "${workspaceFolder}/CommitGenerator.DevToys.sln"
+            ],
+            "group": "test",
             "problemMatcher": "$msCompile"
         },
         {
@@ -20,7 +31,7 @@
             ],
             "args": [
                 "build",
-                "${workspaceFolder}"
+                "${workspaceFolder}/CommitGenerator.DevToys.sln"
             ],
             "group": {
                 "kind": "build",

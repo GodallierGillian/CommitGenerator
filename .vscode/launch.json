@@ -1,4 +1,4 @@
-{        
+{
     "version": "0.2.0",
     "configurations": [
         {
@@ -7,7 +7,19 @@
             "request": "launch",
             "program": "${env:DevToysGuiDebugEntryPoint}",
             "env": {
-                "EXTRAPLUGIN": "${workspaceFolder}/bin/Debug/net8.0"
+                "EXTRAPLUGIN": "${workspaceFolder}/src/CommitGenerator.DevToys/bin/Debug/net8.0"
+            },
+            "preLaunchTask": "build"
+        },
+        {
+            "name": "Lancer DevToys CLI Debug",
+            "type": "coreclr",
+            "request": "launch",
+            "program": "${env:DevToysCliDebugEntryPoint}",
+            "args": ["commit", "--type", "feat", "--description", "test from the debugger"],
+            "console": "integratedTerminal",
+            "env": {
+                "EXTRAPLUGIN": "${workspaceFolder}/src/CommitGenerator.DevToys/bin/Debug/net8.0"
             },
             "preLaunchTask": "build"
         }
