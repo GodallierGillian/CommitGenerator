@@ -94,7 +94,7 @@ jobs:
       # 8. Upload Main artifact
       - name: Upload main artifact
         if: github.event_name == 'push' && github.ref == 'refs/heads/main'
-        uses: actions/upload-artifact@v4
+        uses: actions/upload-artifact@v7
         with:
           name: v${{ steps.meta.outputs.version }}-main
           path: artifacts/*.nupkg
@@ -105,7 +105,7 @@ jobs:
       # 9. Upload Pull Request artifact
       - name: Upload MR artifact
         if: github.event_name == 'pull_request'
-        uses: actions/upload-artifact@v4
+        uses: actions/upload-artifact@v7
         with:
           name: v${{ steps.meta.outputs.version }}-MR${{ github.event.pull_request.number }}
           path: artifacts/*.nupkg
@@ -115,7 +115,7 @@ jobs:
       # 10. Upload Release artifact
       - name: Upload release artifact
         if: github.event_name == 'release'
-        uses: actions/upload-artifact@v4
+        uses: actions/upload-artifact@v7
         with:
           name: v${{ steps.meta.outputs.version }}
           path: artifacts/*.nupkg
