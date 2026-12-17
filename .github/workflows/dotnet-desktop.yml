@@ -16,60 +16,108 @@ on:
 permissions:
   contents: read
 
+env:
+  PROJECT_PATH: ./CommitGenerator.csproj
+
 jobs:
   build:
     runs-on: ubuntu-latest
 
     steps:
+      # 1. Checkout
       - name: Checkout
-        uses: actions/checkout@v4
-
-      - name: Setup Node.js
-        uses: actions/setup-node@v4
+        uses: actions/checkout@v7
         with:
-          node-version: 22
-          cache: npm
+          fetch-depth: 1
 
-      - name: Install dependencies
-        run: npm ci
+      # 2. Setup .NET
+      - name: Setup .NET
+        uses: actions/setup-dotnet@v4
+        with:
+          dotnet-version: 8.0.x
 
-      - name: Get package version
+      # 3. Get project version
+      - name: Get version
         id: meta
         shell: bash
         run: |
-          VERSION=$(node -p "require('./package.json').version")
+          VERSION=$(dotnet msbuild "$PROJECT_PATH" \
+            -getProperty:PackageVersion -nologo)
+
+          if [ -z "$VERSION" ]; then
+            VERSION=$(dotnet msbuild "$PROJECT_PATH" \
+              -getProperty:Version -nologo)
+          fi
+
+          if [ "$GITHUB_EVENT_NAME" = "release" ]; then
+            VERSION="${GITHUB_REF_NAME#v}"
+          fi
+
+          if [ -z "$VERSION" ]; then
+            echo "Unable to determine project version!"
+            exit 1
+          fi
+
           echo "version=$VERSION" >> "$GITHUB_OUTPUT"
+          echo "Detected version: $VERSION"
 
-      - name: Build plugin
-        run: npm run build
+      # 4. Restore dependencies
+      - name: Restore dependencies
+        run: dotnet restore "$PROJECT_PATH"
 
-      # Build sur main
+      # 5. Check deprecated dependencies (non-blocking)
+      - name: Check deprecated dependencies
+        continue-on-error: true
+        shell: bash
+        run: |
+          echo "Checking deprecated NuGet dependencies..."
+
+          dotnet list "$PROJECT_PATH" package --deprecated \
+            || echo "::warning::Unable to complete deprecated dependency check."
+
+      # 6. Build
+      - name: Build
+        run: |
+          dotnet build "$PROJECT_PATH" \
+            --configuration Release \
+            --no-restore
+
+      # 7. Pack DevToys extension
+      - name: Pack DevToys extension
+        run: |
+          dotnet pack "$PROJECT_PATH" \
+            --configuration Release \
+            --no-build \
+            --output ./artifacts \
+            -p:PackageVersion=${{ steps.meta.outputs.version }}
+
+      # 8. Upload Main artifact
       - name: Upload main artifact
         if: github.event_name == 'push' && github.ref == 'refs/heads/main'
         uses: actions/upload-artifact@v4
         with:
           name: v${{ steps.meta.outputs.version }}-main
-          path: dist/
+          path: artifacts/*.nupkg
           if-no-files-found: error
           overwrite: true
-          retention-days: 90
+          retention-days: 30
 
-      # Build sur Pull Request
+      # 9. Upload Pull Request artifact
       - name: Upload MR artifact
         if: github.event_name == 'pull_request'
         uses: actions/upload-artifact@v4
         with:
           name: v${{ steps.meta.outputs.version }}-MR${{ github.event.pull_request.number }}
-          path: dist/
+          path: artifacts/*.nupkg
           if-no-files-found: error
           retention-days: 7
 
-      # Build sur Release
+      # 10. Upload Release artifact
       - name: Upload release artifact
         if: github.event_name == 'release'
         uses: actions/upload-artifact@v4
         with:
           name: v${{ steps.meta.outputs.version }}
-          path: dist/
+          path: artifacts/*.nupkg
           if-no-files-found: error
           retention-days: 90

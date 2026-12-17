@@ -1,4 +1,4 @@
-namespace GitCommit.Core;
+namespace CommitGenerator.Core;
 
 /// <summary>Un type de commit Conventional Commits et le gitmoji proposé par défaut.</summary>
 internal sealed record CommitType(string Name, string Description, string DefaultGitmojiCode);

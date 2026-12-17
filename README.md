@@ -1,4 +1,4 @@
-# GitCommit — extension DevToys
+# CommitGenerator — extension DevToys
 
 Générateur de messages de commit conformes à [Conventional Commits](https://www.conventionalcommits.org/fr/),
 avec [gitmoji](https://gitmoji.dev) optionnel et nom du projet entre crochets, pour [DevToys 2](https://devtoys.app).
@@ -31,7 +31,7 @@ Closes #12
 
 ## Installation
 
-1. `dotnet pack -c Release` : le paquet est créé dans `bin/Release/GitCommit.DevToys.1.0.0.nupkg`.
+1. `dotnet pack -c Release` : le paquet est créé dans `bin/Release/CommitGenerator.DevToys.1.0.0.nupkg`.
 2. Dans DevToys : **Paramètres → Gérer les extensions → Installer une extension**, puis choisir le `.nupkg`.
 3. Redémarrer DevToys : l'outil **Commit Git** apparaît dans le groupe *Générateurs*.
 

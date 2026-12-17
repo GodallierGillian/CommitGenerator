@@ -7,15 +7,15 @@
     <Nullable>enable</Nullable>
     <LangVersion>latest</LangVersion>
     <NoWarn>$(NoWarn);NU5104</NoWarn>
-    <RootNamespace>GitCommit</RootNamespace>
-    <AssemblyName>GitCommit</AssemblyName>
+    <RootNamespace>CommitGenerator</RootNamespace>
+    <AssemblyName>CommitGenerator</AssemblyName>
 
     <!-- Paquet NuGet installable via DevToys > Gérer les extensions > Installer une extension -->
     <IsPackable>true</IsPackable>
-    <PackageId>GitCommit.DevToys</PackageId>
-    <Version>1.0.0</Version>
-    <Title>GitCommit - Générateur de messages Conventional Commits + Gitmoji</Title>
-    <Authors>gilli</Authors>
+    <PackageId>CommitGenerator.DevToys</PackageId>
+    <Version>0.0.1</Version>
+    <Title>CommitGenerator - Générateur de messages Conventional Commits + Gitmoji</Title>
+    <Authors>gillian.godallier</Authors>
     <Description>Extension DevToys : génère des messages de commit qui respectent Conventional Commits, avec gitmoji optionnel choisi selon le type de commit et nom du projet entre crochets (liste de projets mémorisée).</Description>
     <PackageTags>devtoys-app git commit conventional-commits gitmoji generator</PackageTags>
     <PackageReadmeFile>README.md</PackageReadmeFile>
@@ -37,7 +37,7 @@
 
   <ItemGroup>
     <EmbeddedResource Update="Strings.resx">
-      <LogicalName>GitCommit.Strings.resources</LogicalName>
+      <LogicalName>CommitGenerator.Strings.resources</LogicalName>
     </EmbeddedResource>
     <None Include="README.md" Pack="true" PackagePath="\" />
   </ItemGroup>
