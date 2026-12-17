@@ -51,6 +51,7 @@ $RECYCLE.BIN/
 
 # github
 .github/*
+!.github/workflows/
 
 # ==========================================
 # Environnement, Secrets et Bases de données
