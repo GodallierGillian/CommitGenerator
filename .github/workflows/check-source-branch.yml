@@ -1,5 +1,8 @@
 name: Vérification branche source vers main
 
+permissions:
+  contents: read
+  
 on:
   pull_request:
     branches:
