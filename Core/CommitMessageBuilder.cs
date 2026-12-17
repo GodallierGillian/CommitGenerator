@@ -1,7 +1,7 @@
 using System.Globalization;
 using System.Text;
 
-namespace GitCommit.Core;
+namespace CommitGenerator.Core;
 
 /// <summary>Où placer un élément (gitmoji, nom du projet) dans la ligne d'en-tête.</summary>
 internal enum Placement

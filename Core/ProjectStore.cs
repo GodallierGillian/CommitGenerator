@@ -1,7 +1,7 @@
 using System.Text.Json;
 using DevToys.Api;
 
-namespace GitCommit.Core;
+namespace CommitGenerator.Core;
 
 /// <summary>
 /// Liste des projets mémorisés (le plus récent en premier), persistée dans les paramètres de DevToys.
@@ -9,7 +9,7 @@ namespace GitCommit.Core;
 internal sealed class ProjectStore
 {
     private static readonly SettingDefinition<string> ProjectsSetting
-        = new(name: "GitCommitGui.Projects", defaultValue: "[]");
+        = new(name: "CommitGeneratorGui.Projects", defaultValue: "[]");
 
     private readonly ISettingsProvider _settings;
 

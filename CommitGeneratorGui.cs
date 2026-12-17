@@ -1,50 +1,50 @@
 using System.ComponentModel.Composition;
 using DevToys.Api;
-using GitCommit.Core;
+using CommitGenerator.Core;
 using static DevToys.Api.GUI;
 
-namespace GitCommit;
+namespace CommitGenerator;
 
 [Export(typeof(IGuiTool))]
-[Name("GitCommit")]
+[Name("CommitGenerator")]
 [ToolDisplayInformation(
     IconFontName = Icons.Font,
     IconGlyph = Icons.Code,
     GroupName = PredefinedCommonToolGroupNames.Generators,
-    ResourceManagerAssemblyIdentifier = nameof(GitCommitAssemblyIdentifier),
+    ResourceManagerAssemblyIdentifier = nameof(CommitGeneratorAssemblyIdentifier),
     ResourceManagerBaseName = Strings.BaseName,
     ShortDisplayTitleResourceName = Strings.ShortDisplayTitle,
     LongDisplayTitleResourceName = Strings.LongDisplayTitle,
     DescriptionResourceName = Strings.Description,
     AccessibleNameResourceName = Strings.AccessibleName,
     SearchKeywordsResourceName = Strings.SearchKeywords)]
-internal sealed class GitCommitGui : IGuiTool, IDisposable
+internal sealed class CommitGeneratorGui : IGuiTool, IDisposable
 {
     // ---------------------------------------------------------------- Paramètres mémorisés
 
     private static readonly SettingDefinition<string> LastProjectSetting
-        = new(name: $"{nameof(GitCommitGui)}.LastProject", defaultValue: string.Empty);
+        = new(name: $"{nameof(CommitGeneratorGui)}.LastProject", defaultValue: string.Empty);
 
     private static readonly SettingDefinition<string> LastTypeSetting
-        = new(name: $"{nameof(GitCommitGui)}.LastType", defaultValue: "feat");
+        = new(name: $"{nameof(CommitGeneratorGui)}.LastType", defaultValue: "feat");
 
     private static readonly SettingDefinition<bool> IncludeProjectSetting
-        = new(name: $"{nameof(GitCommitGui)}.IncludeProject", defaultValue: true);
+        = new(name: $"{nameof(CommitGeneratorGui)}.IncludeProject", defaultValue: true);
 
     private static readonly SettingDefinition<bool> AutoRememberSetting
-        = new(name: $"{nameof(GitCommitGui)}.AutoRemember", defaultValue: true);
+        = new(name: $"{nameof(CommitGeneratorGui)}.AutoRemember", defaultValue: true);
 
     private static readonly SettingDefinition<bool> UseGitmojiSetting
-        = new(name: $"{nameof(GitCommitGui)}.UseGitmoji", defaultValue: true);
+        = new(name: $"{nameof(CommitGeneratorGui)}.UseGitmoji", defaultValue: true);
 
     private static readonly SettingDefinition<Placement> ProjectPlacementSetting
-        = EnumSetting($"{nameof(GitCommitGui)}.ProjectPlacement", Placement.BeforeType);
+        = EnumSetting($"{nameof(CommitGeneratorGui)}.ProjectPlacement", Placement.BeforeType);
 
     private static readonly SettingDefinition<Placement> EmojiPlacementSetting
-        = EnumSetting($"{nameof(GitCommitGui)}.EmojiPlacement", Placement.BeforeType);
+        = EnumSetting($"{nameof(CommitGeneratorGui)}.EmojiPlacement", Placement.BeforeType);
 
     private static readonly SettingDefinition<EmojiStyle> EmojiStyleSetting
-        = EnumSetting($"{nameof(GitCommitGui)}.EmojiStyle", EmojiStyle.Unicode);
+        = EnumSetting($"{nameof(CommitGeneratorGui)}.EmojiStyle", EmojiStyle.Unicode);
 
     private static SettingDefinition<T> EnumSetting<T>(string name, T defaultValue) where T : struct, Enum
         => new(
@@ -91,7 +91,7 @@ internal sealed class GitCommitGui : IGuiTool, IDisposable
     private CancellationTokenSource? _noticeCts;
 
     [ImportingConstructor]
-    public GitCommitGui(ISettingsProvider settings, IClipboard clipboard)
+    public CommitGeneratorGui(ISettingsProvider settings, IClipboard clipboard)
     {
         _settings = settings;
         _clipboard = clipboard;

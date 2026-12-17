@@ -1,14 +1,14 @@
 using System.ComponentModel.Composition;
 using DevToys.Api;
 
-namespace GitCommit;
+namespace CommitGenerator;
 
 /// <summary>
 /// Permet à DevToys de retrouver l'assembly qui contient les ressources (Strings.resx) de l'extension.
 /// </summary>
 [Export(typeof(IResourceAssemblyIdentifier))]
-[Name(nameof(GitCommitAssemblyIdentifier))]
-internal sealed class GitCommitAssemblyIdentifier : IResourceAssemblyIdentifier
+[Name(nameof(CommitGeneratorAssemblyIdentifier))]
+internal sealed class CommitGeneratorAssemblyIdentifier : IResourceAssemblyIdentifier
 {
     public ValueTask<FontDefinition[]> GetFontDefinitionsAsync()
         => ValueTask.FromResult(Array.Empty<FontDefinition>());
@@ -19,7 +19,7 @@ internal sealed class GitCommitAssemblyIdentifier : IResourceAssemblyIdentifier
 /// </summary>
 internal static class Strings
 {
-    public const string BaseName = "GitCommit.Strings";
+    public const string BaseName = "CommitGenerator.Strings";
     public const string ShortDisplayTitle = nameof(ShortDisplayTitle);
     public const string LongDisplayTitle = nameof(LongDisplayTitle);
     public const string Description = nameof(Description);
