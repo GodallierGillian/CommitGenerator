@@ -20,7 +20,8 @@ permissions:
   contents: read
 
 env:
-  PROJECT_PATH: ./CommitGenerator.csproj
+  SOLUTION_PATH: ./CommitGenerator.DevToys.sln
+  PROJECT_PATH: ./src/CommitGenerator.DevToys/CommitGenerator.DevToys.csproj
 
 jobs:
   build:
@@ -77,9 +78,9 @@ jobs:
           echo "retention=$RETENTION" >> "$GITHUB_OUTPUT"
           echo "Detected version: $VERSION -> $FINAL_NAME"
 
-      # 4. Restore dependencies
+      # 4. Restore dependencies (extension + tests)
       - name: Restore dependencies
-        run: dotnet restore "$PROJECT_PATH"
+        run: dotnet restore "$SOLUTION_PATH"
 
       # 5. Check deprecated dependencies (non-blocking)
       - name: Check deprecated dependencies
@@ -90,14 +91,22 @@ jobs:
           dotnet list "$PROJECT_PATH" package --deprecated \
             || echo "::warning::Unable to complete deprecated dependency check."
 
-      # 6. Build
+      # 6. Build (extension + tests)
       - name: Build
         run: |
-          dotnet build "$PROJECT_PATH" \
+          dotnet build "$SOLUTION_PATH" \
             --configuration Release \
             --no-restore
 
-      # 7. Pack DevToys extension & rename output
+      # 7. Unit tests
+      - name: Test
+        run: |
+          dotnet test "$SOLUTION_PATH" \
+            --configuration Release \
+            --no-build \
+            --logger "console;verbosity=normal"
+
+      # 8. Pack DevToys extension & rename output
       - name: Pack DevToys extension
         shell: bash
         run: |
@@ -110,7 +119,7 @@ jobs:
           # Renomme le .nupkg généré avec le nom souhaité pour l'artefact
           mv artifacts/*.nupkg "artifacts/${{ steps.meta.outputs.final_name }}"
 
-      # 8. Upload direct .nupkg artifact (without zip)
+      # 9. Upload direct .nupkg artifact (without zip)
       - name: Upload artifact
         uses: actions/upload-artifact@v7
         with:

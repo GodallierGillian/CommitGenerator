@@ -1,0 +1,60 @@
+<Project Sdk="Microsoft.NET.Sdk">
+
+  <PropertyGroup>
+    <!-- DevToys 2.x runs on .NET 8: the extension must target net8.0 to be loaded. -->
+    <TargetFramework>net8.0</TargetFramework>
+    <ImplicitUsings>enable</ImplicitUsings>
+    <Nullable>enable</Nullable>
+    <LangVersion>latest</LangVersion>
+    <NoWarn>$(NoWarn);NU5104</NoWarn>
+    <RootNamespace>CommitGenerator</RootNamespace>
+    <AssemblyName>CommitGenerator</AssemblyName>
+    <GenerateDocumentationFile>true</GenerateDocumentationFile>
+    <!-- Only the default (English) and French translations are shipped. -->
+    <SatelliteResourceLanguages>en;fr</SatelliteResourceLanguages>
+  </PropertyGroup>
+
+  <!-- NuGet package, installable from DevToys > Manage extensions > Install an extension. -->
+  <PropertyGroup>
+    <IsPackable>true</IsPackable>
+    <PackageId>CommitGenerator.DevToys</PackageId>
+    <Version>0.0.1</Version>
+    <Title>CommitGenerator - Conventional Commits + Gitmoji message generator</Title>
+    <Authors>gillian.godallier</Authors>
+    <Description>DevToys extension (English / French): generates commit messages that follow Conventional Commits, with an optional gitmoji chosen from the commit type and the project name in brackets (remembered project list). Also available from the DevToys CLI.</Description>
+    <PackageTags>devtoys-app git commit conventional-commits gitmoji generator</PackageTags>
+    <PackageReadmeFile>README.md</PackageReadmeFile>
+    <PackageIcon>icon.png</PackageIcon>
+    <PackageLicenseExpression>MIT</PackageLicenseExpression>
+    <IncludeBuildOutput>true</IncludeBuildOutput>
+  </PropertyGroup>
+
+  <ItemGroup>
+    <!-- The API version must be <= the installed DevToys version (2.0.9 here). -->
+    <PackageReference Include="DevToys.Api" Version="2.0.9-preview" />
+  </ItemGroup>
+
+  <ItemGroup>
+    <InternalsVisibleTo Include="CommitGenerator.DevToys.Tests" />
+  </ItemGroup>
+
+  <ItemGroup>
+    <!-- Strongly typed accessor (CommitGenerator.Resources.Strings) generated at build time from the default resx. -->
+    <EmbeddedResource Update="Resources\Strings.resx">
+      <Generator>MSBuild:Compile</Generator>
+      <StronglyTypedLanguage>CSharp</StronglyTypedLanguage>
+      <StronglyTypedNamespace>CommitGenerator.Resources</StronglyTypedNamespace>
+      <StronglyTypedClassName>Strings</StronglyTypedClassName>
+      <StronglyTypedFileName>$(IntermediateOutputPath)Strings.Designer.cs</StronglyTypedFileName>
+    </EmbeddedResource>
+    <EmbeddedResource Update="Resources\Strings.fr.resx">
+      <DependentUpon>Strings.resx</DependentUpon>
+    </EmbeddedResource>
+  </ItemGroup>
+
+  <ItemGroup>
+    <None Include="..\..\README.md" Pack="true" PackagePath="\" Link="README.md" />
+    <None Include="..\..\assets\icon.png" Pack="true" PackagePath="\" Link="icon.png" />
+  </ItemGroup>
+
+</Project>

@@ -1,0 +1,528 @@
+<?xml version="1.0" encoding="utf-8"?>
+<root>
+  <resheader name="resmimetype">
+    <value>text/microsoft-resx</value>
+  </resheader>
+  <resheader name="version">
+    <value>2.0</value>
+  </resheader>
+  <resheader name="reader">
+    <value>System.Resources.ResXResourceReader, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+  </resheader>
+  <resheader name="writer">
+    <value>System.Resources.ResXResourceWriter, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+  </resheader>
+  <data name="ShortDisplayTitle" xml:space="preserve">
+    <value>Commit Git</value>
+  </data>
+  <data name="LongDisplayTitle" xml:space="preserve">
+    <value>Générateur de messages de commit (Conventional Commits + Gitmoji)</value>
+  </data>
+  <data name="Description" xml:space="preserve">
+    <value>Compose un message de commit conforme à Conventional Commits, avec gitmoji selon le type et nom du projet entre crochets.</value>
+  </data>
+  <data name="AccessibleName" xml:space="preserve">
+    <value>Générateur de messages de commit Git</value>
+  </data>
+  <data name="SearchKeywords" xml:space="preserve">
+    <value>git commit message conventional commits gitmoji emoji feat fix chore projet changelog semver</value>
+  </data>
+  <data name="Options_Title" xml:space="preserve">
+    <value>Options du message</value>
+  </data>
+  <data name="Options_Description" xml:space="preserve">
+    <value>Nom du projet, gitmoji et position de chaque élément dans l'en-tête.</value>
+  </data>
+  <data name="Opt_Project_Title" xml:space="preserve">
+    <value>Ajouter le nom du projet</value>
+  </data>
+  <data name="Opt_Project_Description" xml:space="preserve">
+    <value>Insère « [Projet] » dans l'en-tête du commit.</value>
+  </data>
+  <data name="Opt_ProjectPlacement_Title" xml:space="preserve">
+    <value>Position du projet</value>
+  </data>
+  <data name="Opt_ProjectPlacement_BeforeType" xml:space="preserve">
+    <value>Au début : [Projet] feat: …</value>
+  </data>
+  <data name="Opt_ProjectPlacement_AfterColon" xml:space="preserve">
+    <value>Après les deux-points : feat: [Projet] …</value>
+  </data>
+  <data name="Opt_Remember_Title" xml:space="preserve">
+    <value>Mémoriser le projet lors de la copie</value>
+  </data>
+  <data name="Opt_Remember_Description" xml:space="preserve">
+    <value>Ajoute automatiquement le projet à la liste quand vous copiez le message.</value>
+  </data>
+  <data name="Opt_Gitmoji_Title" xml:space="preserve">
+    <value>Ajouter un gitmoji</value>
+  </data>
+  <data name="Opt_Gitmoji_Description" xml:space="preserve">
+    <value>Emoji choisi automatiquement selon le type (modifiable). Voir gitmoji.dev.</value>
+  </data>
+  <data name="Opt_EmojiStyle_Title" xml:space="preserve">
+    <value>Format du gitmoji</value>
+  </data>
+  <data name="Opt_EmojiStyle_Unicode" xml:space="preserve">
+    <value>Emoji Unicode : ✨</value>
+  </data>
+  <data name="Opt_EmojiStyle_Shortcode" xml:space="preserve">
+    <value>Code court : :sparkles:</value>
+  </data>
+  <data name="Opt_EmojiPlacement_Title" xml:space="preserve">
+    <value>Position du gitmoji</value>
+  </data>
+  <data name="Opt_EmojiPlacement_Description" xml:space="preserve">
+    <value>« Après les deux-points » garde un en-tête 100 % Conventional Commits (commitlint).</value>
+  </data>
+  <data name="Opt_EmojiPlacement_BeforeType" xml:space="preserve">
+    <value>Au début : ✨ feat: …</value>
+  </data>
+  <data name="Opt_EmojiPlacement_AfterColon" xml:space="preserve">
+    <value>Après les deux-points : feat: ✨ …</value>
+  </data>
+  <data name="Project_Title" xml:space="preserve">
+    <value>Projet</value>
+  </data>
+  <data name="Project_Menu" xml:space="preserve">
+    <value>Projets</value>
+  </data>
+  <data name="Project_Save" xml:space="preserve">
+    <value>Mémoriser</value>
+  </data>
+  <data name="Project_Delete" xml:space="preserve">
+    <value>Oublier</value>
+  </data>
+  <data name="Project_None" xml:space="preserve">
+    <value>(aucun projet mémorisé)</value>
+  </data>
+  <data name="Type_Title" xml:space="preserve">
+    <value>Type de commit</value>
+  </data>
+  <data name="Gitmoji_Title" xml:space="preserve">
+    <value>Gitmoji</value>
+  </data>
+  <data name="Gitmoji_Description" xml:space="preserve">
+    <value>Proposé selon le type ; choisissez-en un autre si besoin.</value>
+  </data>
+  <data name="Scope_Title" xml:space="preserve">
+    <value>Portée (scope) — facultative, ex : api, ui, auth</value>
+  </data>
+  <data name="Description_Title" xml:space="preserve">
+    <value>Description — courte, à l'impératif, sans point final</value>
+  </data>
+  <data name="Breaking_Title" xml:space="preserve">
+    <value>Changement cassant (breaking change)</value>
+  </data>
+  <data name="Breaking_Description" xml:space="preserve">
+    <value>Ajoute « ! » après le type, ex : feat(api)!: …</value>
+  </data>
+  <data name="Breaking_On" xml:space="preserve">
+    <value>Oui</value>
+  </data>
+  <data name="Breaking_Off" xml:space="preserve">
+    <value>Non</value>
+  </data>
+  <data name="BreakingText_Title" xml:space="preserve">
+    <value>Description du changement cassant (pied de page « BREAKING CHANGE: »)</value>
+  </data>
+  <data name="Body_Title" xml:space="preserve">
+    <value>Corps — facultatif : le pourquoi et le comment</value>
+  </data>
+  <data name="Footer_Title" xml:space="preserve">
+    <value>Pied de page — facultatif, ex : Closes #123, Refs: #45, Co-authored-by: …</value>
+  </data>
+  <data name="Warnings_Title" xml:space="preserve">
+    <value>À vérifier</value>
+  </data>
+  <data name="Output_Title" xml:space="preserve">
+    <value>Message de commit  ·  en-tête : {0}/{1} caractères</value>
+  </data>
+  <data name="Copy_Message" xml:space="preserve">
+    <value>Copier le message</value>
+  </data>
+  <data name="Copy_Command" xml:space="preserve">
+    <value>Commande git</value>
+  </data>
+  <data name="Copy_Bash" xml:space="preserve">
+    <value>Copier pour Bash / Git Bash / zsh</value>
+  </data>
+  <data name="Copy_PowerShell" xml:space="preserve">
+    <value>Copier pour PowerShell</value>
+  </data>
+  <data name="Reset" xml:space="preserve">
+    <value>Nouveau</value>
+  </data>
+  <data name="Notice_NoProjectToSave_Title" xml:space="preserve">
+    <value>Aucun projet à mémoriser</value>
+  </data>
+  <data name="Notice_NoProjectToSave_Description" xml:space="preserve">
+    <value>Saisissez d'abord un nom de projet.</value>
+  </data>
+  <data name="Notice_ProjectSaved" xml:space="preserve">
+    <value>Projet mémorisé</value>
+  </data>
+  <data name="Notice_ProjectAlreadySaved" xml:space="preserve">
+    <value>Projet déjà dans la liste</value>
+  </data>
+  <data name="Notice_ProjectForgotten" xml:space="preserve">
+    <value>Projet retiré de la liste</value>
+  </data>
+  <data name="Notice_ProjectNotInList" xml:space="preserve">
+    <value>Projet absent de la liste</value>
+  </data>
+  <data name="Notice_NoProjectEntered" xml:space="preserve">
+    <value>Aucun projet saisi.</value>
+  </data>
+  <data name="Notice_Incomplete_Title" xml:space="preserve">
+    <value>Message incomplet</value>
+  </data>
+  <data name="Notice_MessageCopied" xml:space="preserve">
+    <value>Message copié dans le presse-papiers</value>
+  </data>
+  <data name="Notice_CommandCopied" xml:space="preserve">
+    <value>Commande copiée dans le presse-papiers</value>
+  </data>
+  <data name="Notice_CopyFailed" xml:space="preserve">
+    <value>Impossible d'accéder au presse-papiers</value>
+  </data>
+  <data name="Warning_DescriptionMissing" xml:space="preserve">
+    <value>La description est obligatoire.</value>
+  </data>
+  <data name="Warning_DescriptionTrailingPeriod" xml:space="preserve">
+    <value>Évitez le point final dans la description.</value>
+  </data>
+  <data name="Warning_DescriptionStartsUppercase" xml:space="preserve">
+    <value>Par convention la description commence par une minuscule (ex : « ajoute… »).</value>
+  </data>
+  <data name="Warning_ScopeWhitespace" xml:space="preserve">
+    <value>La portée (scope) ne doit pas contenir d'espace.</value>
+  </data>
+  <data name="Warning_ScopeInvalidCharacters" xml:space="preserve">
+    <value>La portée (scope) ne doit pas contenir « ( », « ) » ni « : ».</value>
+  </data>
+  <data name="Warning_ProjectBrackets" xml:space="preserve">
+    <value>Le nom du projet ne doit pas contenir de crochets.</value>
+  </data>
+  <data name="Warning_HeaderTooLong" xml:space="preserve">
+    <value>L'en-tête fait {0} caractères : au-delà de {1}, commitlint le refuse.</value>
+  </data>
+  <data name="Warning_HeaderLong" xml:space="preserve">
+    <value>L'en-tête fait {0} caractères ({1} maximum conseillés).</value>
+  </data>
+  <data name="Warning_BreakingWithoutDescription" xml:space="preserve">
+    <value>Changement cassant : décrivez-le pour générer le pied de page « BREAKING CHANGE: … » (facultatif avec « ! »).</value>
+  </data>
+  <data name="Cli_Description" xml:space="preserve">
+    <value>Génère un message Conventional Commits, avec gitmoji et nom de projet facultatifs.</value>
+  </data>
+  <data name="Cli_Option_Type" xml:space="preserve">
+    <value>Type de commit : feat, fix, docs, style, refactor, perf, test, build, ci, chore ou revert (par défaut : feat).</value>
+  </data>
+  <data name="Cli_Option_Scope" xml:space="preserve">
+    <value>Portée facultative, ex : api.</value>
+  </data>
+  <data name="Cli_Option_Description" xml:space="preserve">
+    <value>Courte description du changement (obligatoire).</value>
+  </data>
+  <data name="Cli_Option_Body" xml:space="preserve">
+    <value>Corps facultatif : le pourquoi et le comment.</value>
+  </data>
+  <data name="Cli_Option_Footer" xml:space="preserve">
+    <value>Pied de page facultatif, ex : "Closes #123".</value>
+  </data>
+  <data name="Cli_Option_Breaking" xml:space="preserve">
+    <value>Marque le commit comme changement cassant (ajoute « ! »).</value>
+  </data>
+  <data name="Cli_Option_BreakingDescription" xml:space="preserve">
+    <value>Description du changement cassant (pied de page « BREAKING CHANGE: »).</value>
+  </data>
+  <data name="Cli_Option_Project" xml:space="preserve">
+    <value>Nom de projet facultatif, écrit [Projet].</value>
+  </data>
+  <data name="Cli_Option_ProjectPlacement" xml:space="preserve">
+    <value>Position du projet : BeforeType ou AfterColon (par défaut : BeforeType).</value>
+  </data>
+  <data name="Cli_Option_Gitmoji" xml:space="preserve">
+    <value>Gitmoji : auto (selon le type), none, ou un code court comme :sparkles: (par défaut : auto).</value>
+  </data>
+  <data name="Cli_Option_EmojiStyle" xml:space="preserve">
+    <value>Format du gitmoji : Unicode ou Shortcode (par défaut : Unicode).</value>
+  </data>
+  <data name="Cli_Option_EmojiPlacement" xml:space="preserve">
+    <value>Position du gitmoji : BeforeType ou AfterColon (par défaut : BeforeType).</value>
+  </data>
+  <data name="Cli_Option_GitCommand" xml:space="preserve">
+    <value>Affiche une commande git commit prête à l'emploi pour le shell indiqué (Bash ou PowerShell) au lieu du message.</value>
+  </data>
+  <data name="Cli_Error_UnknownType" xml:space="preserve">
+    <value>Type de commit inconnu « {0} ». Valeurs attendues : {1}.</value>
+  </data>
+  <data name="Cli_Error_UnknownGitmoji" xml:space="preserve">
+    <value>Gitmoji inconnu « {0} ». Utilisez un code court comme :sparkles:, « auto » ou « none ».</value>
+  </data>
+  <data name="Cli_Error_InvalidValue" xml:space="preserve">
+    <value>Valeur « {0} » invalide pour l'option --{1}. Valeurs attendues : {2}.</value>
+  </data>
+  <data name="Cli_Warning" xml:space="preserve">
+    <value>Avertissement : {0}</value>
+  </data>
+  <data name="CommitType_feat" xml:space="preserve">
+    <value>Nouvelle fonctionnalité</value>
+  </data>
+  <data name="CommitType_fix" xml:space="preserve">
+    <value>Correction de bug</value>
+  </data>
+  <data name="CommitType_docs" xml:space="preserve">
+    <value>Documentation uniquement</value>
+  </data>
+  <data name="CommitType_style" xml:space="preserve">
+    <value>Mise en forme, sans impact sur le code (espaces, formatage…)</value>
+  </data>
+  <data name="CommitType_refactor" xml:space="preserve">
+    <value>Refactorisation (ni correctif ni fonctionnalité)</value>
+  </data>
+  <data name="CommitType_perf" xml:space="preserve">
+    <value>Amélioration des performances</value>
+  </data>
+  <data name="CommitType_test" xml:space="preserve">
+    <value>Ajout ou correction de tests</value>
+  </data>
+  <data name="CommitType_build" xml:space="preserve">
+    <value>Système de build ou dépendances externes</value>
+  </data>
+  <data name="CommitType_ci" xml:space="preserve">
+    <value>Configuration de l'intégration continue</value>
+  </data>
+  <data name="CommitType_chore" xml:space="preserve">
+    <value>Tâches diverses (configuration, outillage…)</value>
+  </data>
+  <data name="CommitType_revert" xml:space="preserve">
+    <value>Annulation d'un commit précédent</value>
+  </data>
+  <data name="Gitmoji_sparkles" xml:space="preserve">
+    <value>Nouvelle fonctionnalité</value>
+  </data>
+  <data name="Gitmoji_bug" xml:space="preserve">
+    <value>Corriger un bug</value>
+  </data>
+  <data name="Gitmoji_ambulance" xml:space="preserve">
+    <value>Correctif critique (hotfix)</value>
+  </data>
+  <data name="Gitmoji_adhesive_bandage" xml:space="preserve">
+    <value>Correctif simple pour un problème non critique</value>
+  </data>
+  <data name="Gitmoji_memo" xml:space="preserve">
+    <value>Ajouter ou mettre à jour la documentation</value>
+  </data>
+  <data name="Gitmoji_art" xml:space="preserve">
+    <value>Améliorer la structure / le format du code</value>
+  </data>
+  <data name="Gitmoji_recycle" xml:space="preserve">
+    <value>Refactoriser le code</value>
+  </data>
+  <data name="Gitmoji_zap" xml:space="preserve">
+    <value>Améliorer les performances</value>
+  </data>
+  <data name="Gitmoji_white_check_mark" xml:space="preserve">
+    <value>Ajouter, mettre à jour ou faire passer des tests</value>
+  </data>
+  <data name="Gitmoji_test_tube" xml:space="preserve">
+    <value>Ajouter un test qui échoue</value>
+  </data>
+  <data name="Gitmoji_package" xml:space="preserve">
+    <value>Ajouter ou mettre à jour des fichiers compilés ou des paquets</value>
+  </data>
+  <data name="Gitmoji_construction_worker" xml:space="preserve">
+    <value>Ajouter ou mettre à jour le système de CI</value>
+  </data>
+  <data name="Gitmoji_green_heart" xml:space="preserve">
+    <value>Corriger le build de la CI</value>
+  </data>
+  <data name="Gitmoji_wrench" xml:space="preserve">
+    <value>Ajouter ou mettre à jour des fichiers de configuration</value>
+  </data>
+  <data name="Gitmoji_hammer" xml:space="preserve">
+    <value>Ajouter ou mettre à jour des scripts de développement</value>
+  </data>
+  <data name="Gitmoji_rewind" xml:space="preserve">
+    <value>Annuler des modifications (revert)</value>
+  </data>
+  <data name="Gitmoji_fire" xml:space="preserve">
+    <value>Supprimer du code ou des fichiers</value>
+  </data>
+  <data name="Gitmoji_rocket" xml:space="preserve">
+    <value>Déployer</value>
+  </data>
+  <data name="Gitmoji_lipstick" xml:space="preserve">
+    <value>Ajouter ou mettre à jour l'UI et les styles</value>
+  </data>
+  <data name="Gitmoji_tada" xml:space="preserve">
+    <value>Commencer un projet</value>
+  </data>
+  <data name="Gitmoji_lock" xml:space="preserve">
+    <value>Corriger un problème de sécurité ou de confidentialité</value>
+  </data>
+  <data name="Gitmoji_closed_lock_with_key" xml:space="preserve">
+    <value>Ajouter ou mettre à jour des secrets</value>
+  </data>
+  <data name="Gitmoji_bookmark" xml:space="preserve">
+    <value>Publier une version / tag</value>
+  </data>
+  <data name="Gitmoji_rotating_light" xml:space="preserve">
+    <value>Corriger des avertissements du compilateur / linter</value>
+  </data>
+  <data name="Gitmoji_construction" xml:space="preserve">
+    <value>Travail en cours</value>
+  </data>
+  <data name="Gitmoji_arrow_down" xml:space="preserve">
+    <value>Rétrograder des dépendances</value>
+  </data>
+  <data name="Gitmoji_arrow_up" xml:space="preserve">
+    <value>Mettre à jour des dépendances</value>
+  </data>
+  <data name="Gitmoji_pushpin" xml:space="preserve">
+    <value>Figer des dépendances à des versions précises</value>
+  </data>
+  <data name="Gitmoji_chart_with_upwards_trend" xml:space="preserve">
+    <value>Ajouter ou mettre à jour l'analytique ou le suivi</value>
+  </data>
+  <data name="Gitmoji_heavy_plus_sign" xml:space="preserve">
+    <value>Ajouter une dépendance</value>
+  </data>
+  <data name="Gitmoji_heavy_minus_sign" xml:space="preserve">
+    <value>Supprimer une dépendance</value>
+  </data>
+  <data name="Gitmoji_globe_with_meridians" xml:space="preserve">
+    <value>Internationalisation et traduction</value>
+  </data>
+  <data name="Gitmoji_pencil2" xml:space="preserve">
+    <value>Corriger des fautes de frappe</value>
+  </data>
+  <data name="Gitmoji_poop" xml:space="preserve">
+    <value>Écrire du mauvais code à améliorer</value>
+  </data>
+  <data name="Gitmoji_twisted_rightwards_arrows" xml:space="preserve">
+    <value>Fusionner des branches</value>
+  </data>
+  <data name="Gitmoji_alien" xml:space="preserve">
+    <value>Adapter le code à un changement d'API externe</value>
+  </data>
+  <data name="Gitmoji_truck" xml:space="preserve">
+    <value>Déplacer ou renommer des ressources</value>
+  </data>
+  <data name="Gitmoji_page_facing_up" xml:space="preserve">
+    <value>Ajouter ou mettre à jour la licence</value>
+  </data>
+  <data name="Gitmoji_boom" xml:space="preserve">
+    <value>Introduire des changements cassants</value>
+  </data>
+  <data name="Gitmoji_bento" xml:space="preserve">
+    <value>Ajouter ou mettre à jour des assets</value>
+  </data>
+  <data name="Gitmoji_wheelchair" xml:space="preserve">
+    <value>Améliorer l'accessibilité</value>
+  </data>
+  <data name="Gitmoji_bulb" xml:space="preserve">
+    <value>Ajouter ou mettre à jour des commentaires dans le code</value>
+  </data>
+  <data name="Gitmoji_beers" xml:space="preserve">
+    <value>Écrire du code en état d'ébriété</value>
+  </data>
+  <data name="Gitmoji_speech_balloon" xml:space="preserve">
+    <value>Ajouter ou mettre à jour des textes et libellés</value>
+  </data>
+  <data name="Gitmoji_card_file_box" xml:space="preserve">
+    <value>Modifications liées à la base de données</value>
+  </data>
+  <data name="Gitmoji_loud_sound" xml:space="preserve">
+    <value>Ajouter ou mettre à jour des logs</value>
+  </data>
+  <data name="Gitmoji_mute" xml:space="preserve">
+    <value>Supprimer des logs</value>
+  </data>
+  <data name="Gitmoji_busts_in_silhouette" xml:space="preserve">
+    <value>Ajouter ou mettre à jour des contributeurs</value>
+  </data>
+  <data name="Gitmoji_children_crossing" xml:space="preserve">
+    <value>Améliorer l'expérience utilisateur / l'ergonomie</value>
+  </data>
+  <data name="Gitmoji_building_construction" xml:space="preserve">
+    <value>Modifications d'architecture</value>
+  </data>
+  <data name="Gitmoji_iphone" xml:space="preserve">
+    <value>Travailler sur le responsive design</value>
+  </data>
+  <data name="Gitmoji_clown_face" xml:space="preserve">
+    <value>Créer des mocks</value>
+  </data>
+  <data name="Gitmoji_egg" xml:space="preserve">
+    <value>Ajouter ou mettre à jour un easter egg</value>
+  </data>
+  <data name="Gitmoji_see_no_evil" xml:space="preserve">
+    <value>Ajouter ou mettre à jour un fichier .gitignore</value>
+  </data>
+  <data name="Gitmoji_camera_flash" xml:space="preserve">
+    <value>Ajouter ou mettre à jour des snapshots</value>
+  </data>
+  <data name="Gitmoji_alembic" xml:space="preserve">
+    <value>Réaliser des expérimentations</value>
+  </data>
+  <data name="Gitmoji_mag" xml:space="preserve">
+    <value>Améliorer le référencement (SEO)</value>
+  </data>
+  <data name="Gitmoji_label" xml:space="preserve">
+    <value>Ajouter ou mettre à jour des types</value>
+  </data>
+  <data name="Gitmoji_seedling" xml:space="preserve">
+    <value>Ajouter ou mettre à jour des fichiers de seed</value>
+  </data>
+  <data name="Gitmoji_triangular_flag_on_post" xml:space="preserve">
+    <value>Ajouter, modifier ou supprimer des feature flags</value>
+  </data>
+  <data name="Gitmoji_goal_net" xml:space="preserve">
+    <value>Intercepter des erreurs</value>
+  </data>
+  <data name="Gitmoji_dizzy" xml:space="preserve">
+    <value>Ajouter ou mettre à jour des animations et transitions</value>
+  </data>
+  <data name="Gitmoji_wastebasket" xml:space="preserve">
+    <value>Déprécier du code à nettoyer</value>
+  </data>
+  <data name="Gitmoji_passport_control" xml:space="preserve">
+    <value>Code lié aux autorisations, rôles et permissions</value>
+  </data>
+  <data name="Gitmoji_monocle_face" xml:space="preserve">
+    <value>Exploration / inspection de données</value>
+  </data>
+  <data name="Gitmoji_coffin" xml:space="preserve">
+    <value>Supprimer du code mort</value>
+  </data>
+  <data name="Gitmoji_necktie" xml:space="preserve">
+    <value>Ajouter ou mettre à jour la logique métier</value>
+  </data>
+  <data name="Gitmoji_stethoscope" xml:space="preserve">
+    <value>Ajouter ou mettre à jour un healthcheck</value>
+  </data>
+  <data name="Gitmoji_bricks" xml:space="preserve">
+    <value>Modifications liées à l'infrastructure</value>
+  </data>
+  <data name="Gitmoji_technologist" xml:space="preserve">
+    <value>Améliorer l'expérience développeur</value>
+  </data>
+  <data name="Gitmoji_money_with_wings" xml:space="preserve">
+    <value>Sponsoring ou infrastructure liée à l'argent</value>
+  </data>
+  <data name="Gitmoji_thread" xml:space="preserve">
+    <value>Code lié au multithreading ou à la concurrence</value>
+  </data>
+  <data name="Gitmoji_safety_vest" xml:space="preserve">
+    <value>Code lié à la validation</value>
+  </data>
+  <data name="Gitmoji_airplane" xml:space="preserve">
+    <value>Améliorer le support hors ligne</value>
+  </data>
+  <data name="Gitmoji_t_rex" xml:space="preserve">
+    <value>Code de rétrocompatibilité</value>
+  </data>
+</root>
