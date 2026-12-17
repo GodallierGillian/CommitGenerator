@@ -26,6 +26,7 @@
   <ItemGroup>
     <!-- La version de l'API doit être <= à la version de DevToys installée (2.0.9 ici). -->
     <PackageReference Include="DevToys.Api" Version="2.0.9-preview" />
+    <PackageReference Include="SixLabors.ImageSharp" Version="3.2.0" />
   </ItemGroup>
 
   <ItemGroup>
