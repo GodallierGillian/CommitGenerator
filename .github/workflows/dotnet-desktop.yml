@@ -20,15 +20,21 @@ jobs:
   build:
     runs-on: ubuntu-latest
 
-    env:
-      GIT_DEFAULT_HASH: sha256
 
     steps:
+      - name: Debug Git
+        run: |
+          git --version
+          git config --show-origin --get-regexp 'extensions.objectFormat' || true
+          echo "SHA: ${{ github.sha }}"
+          echo "REF: ${{ github.ref }}"
+
       - name: Checkout
-        uses: actions/checkout@v4
+        uses: actions/checkout@v7
         with:
-          fetch-depth: 0
-          ref: ${{ github.event.pull_request.head.sha || github.sha }}
+          fetch-depth: 1
+          persist-credentials: true
+
 
       - name: Setup Node.js
         uses: actions/setup-node@v4
