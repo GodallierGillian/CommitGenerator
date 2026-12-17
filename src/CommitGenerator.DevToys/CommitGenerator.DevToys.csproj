@@ -25,7 +25,7 @@
     <PackageTags>devtoys-app git commit conventional-commits gitmoji generator</PackageTags>
     <PackageReadmeFile>README.md</PackageReadmeFile>
     <PackageIcon>icon.png</PackageIcon>
-    <PackageLicenseExpression>MIT</PackageLicenseExpression>
+    <PackageLicenseExpression>Apache-2.0</PackageLicenseExpression>
     <IncludeBuildOutput>true</IncludeBuildOutput>
   </PropertyGroup>
 
