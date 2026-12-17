@@ -3,7 +3,7 @@
 Générateur de messages de commit conformes à [Conventional Commits](https://www.conventionalcommits.org/fr/),
 avec [gitmoji](https://gitmoji.dev) optionnel et nom du projet entre crochets, pour [DevToys 2](https://devtoys.app).
 
-```
+```text
 [MonProjet] ✨ feat(api)!: ajoute l'export CSV
 
 Le corps explique le pourquoi et le comment.
