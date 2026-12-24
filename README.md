@@ -62,6 +62,8 @@ CommitGenerator/
 │   ├── UI/CommitGenerator/     # GUI tool and CLI command
 │   └── Utils/                  # Constants, exceptions, logging
 ├── tests/CommitGenerator.DevToys.Tests/
+├── tools/CommitGenerator.DocsGenerator/ # Takes the wiki screenshots (Playwright)
+├── generate-docs.ps1           # Runs it against a local DevToys
 └── CommitGenerator.DevToys.sln
 ```
 
@@ -71,6 +73,8 @@ CommitGenerator/
   The `CommitGenerator.Resources.Strings` class is generated at build time.
 - Debugging: set `DevToysGuiDebugEntryPoint` (and `DevToysCliDebugEntryPoint`) to `DevToys.exe` (and `DevToys.CLI.exe`),
   then use the “Lancer DevToys Debug” VS Code profiles or the Visual Studio launch profiles.
+- Wiki screenshots: `.\generate-docs.ps1` closes DevToys, then writes them to `../CommitGenerator.wiki/images`
+  (clone the wiki next to this repository).
 
 ---
 
