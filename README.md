@@ -47,6 +47,8 @@ Closes #12
 
 ## Development
 
+Every folder has a `README.md` describing its role and files: start with [src/CommitGenerator.DevToys](src/CommitGenerator.DevToys/README.md).
+
 ```text
 CommitGenerator/
 ├── .github/workflows/          # CI: build, tests and .nupkg
@@ -62,15 +64,19 @@ CommitGenerator/
 │   ├── UI/CommitGenerator/     # GUI tool and CLI command
 │   └── Utils/                  # Constants, exceptions, logging
 ├── tests/CommitGenerator.DevToys.Tests/
+├── tools/CommitGenerator.DocsGenerator/ # Takes the wiki screenshots (Playwright)
+├── generate-docs.ps1           # Runs it against a local DevToys
 └── CommitGenerator.DevToys.sln
 ```
 
-- Targets `net8.0` (DevToys 2.x runs on .NET 8), `DevToys.Api` 2.0.9-preview.
+- Targets `net8.0` (DevToys 2.x runs on .NET 8), `DevToys.Api` 2.0.10-preview.
 - `dotnet test` runs the unit tests (xUnit).
 - Translations: add every new key to **both** `Strings.resx` and `Strings.fr.resx` (a test checks that they match).
   The `CommitGenerator.Resources.Strings` class is generated at build time.
 - Debugging: set `DevToysGuiDebugEntryPoint` (and `DevToysCliDebugEntryPoint`) to `DevToys.exe` (and `DevToys.CLI.exe`),
   then use the “Lancer DevToys Debug” VS Code profiles or the Visual Studio launch profiles.
+- Wiki screenshots: `.\generate-docs.ps1` closes DevToys, then writes them to `../CommitGenerator.wiki/images`
+  (clone the wiki next to this repository).
 
 ---
 
