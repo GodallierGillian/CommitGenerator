@@ -47,6 +47,8 @@ Closes #12
 
 ## Development
 
+Every folder has a `README.md` describing its role and files: start with [src/CommitGenerator.DevToys](src/CommitGenerator.DevToys/README.md).
+
 ```text
 CommitGenerator/
 ├── .github/workflows/          # CI: build, tests and .nupkg
@@ -67,7 +69,7 @@ CommitGenerator/
 └── CommitGenerator.DevToys.sln
 ```
 
-- Targets `net8.0` (DevToys 2.x runs on .NET 8), `DevToys.Api` 2.0.9-preview.
+- Targets `net8.0` (DevToys 2.x runs on .NET 8), `DevToys.Api` 2.0.10-preview.
 - `dotnet test` runs the unit tests (xUnit).
 - Translations: add every new key to **both** `Strings.resx` and `Strings.fr.resx` (a test checks that they match).
   The `CommitGenerator.Resources.Strings` class is generated at build time.

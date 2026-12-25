@@ -2,7 +2,7 @@ using System.Globalization;
 using System.Text;
 using CommitGenerator.Models;
 
-namespace CommitGenerator.Core;
+namespace CommitGenerator.Core.Messages;
 
 /// <summary>
 /// Composes Conventional Commits messages from a <see cref="CommitRequest"/>.

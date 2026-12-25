@@ -2,7 +2,7 @@ using System.Diagnostics.CodeAnalysis;
 using System.Text.RegularExpressions;
 using CommitGenerator.Models;
 
-namespace CommitGenerator.Core;
+namespace CommitGenerator.Core.Messages;
 
 /// <summary>
 /// Reads an existing Conventional Commits message (optionally with gitmoji and project name)

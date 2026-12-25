@@ -1,6 +1,7 @@
 using System.ComponentModel.Composition;
 using System.Globalization;
 using CommitGenerator.Core;
+using CommitGenerator.Core.Messages;
 using CommitGenerator.Data;
 using CommitGenerator.Data.Interfaces;
 using CommitGenerator.Models;
