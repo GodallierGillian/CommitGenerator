@@ -1,0 +1,7 @@
+<Project>
+  <PropertyGroup>
+    <!-- SourceLink cannot read SHA-256 git repositories: commit information is not embedded. -->
+    <EnableSourceLink>false</EnableSourceLink>
+    <EnableSourceControlManagerQueries>false</EnableSourceControlManagerQueries>
+  </PropertyGroup>
+</Project>
