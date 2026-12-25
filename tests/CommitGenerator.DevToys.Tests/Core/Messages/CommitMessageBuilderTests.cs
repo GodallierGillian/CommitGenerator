@@ -1,7 +1,8 @@
 using CommitGenerator.Core;
+using CommitGenerator.Core.Messages;
 using CommitGenerator.Models;
 
-namespace CommitGenerator.Tests.Core;
+namespace CommitGenerator.Tests.Core.Messages;
 
 /// <summary>
 /// Tests of <see cref="CommitMessageBuilder"/>.

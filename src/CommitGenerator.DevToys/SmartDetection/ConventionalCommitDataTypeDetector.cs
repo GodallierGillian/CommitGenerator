@@ -1,5 +1,6 @@
 using System.ComponentModel.Composition;
 using CommitGenerator.Core;
+using CommitGenerator.Core.Messages;
 using CommitGenerator.Models;
 using CommitGenerator.Utils.Constants;
 using DevToys.Api;

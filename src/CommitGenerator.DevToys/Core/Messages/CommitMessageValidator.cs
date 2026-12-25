@@ -1,7 +1,7 @@
 using CommitGenerator.Models;
 using CommitGenerator.Utils.Constants;
 
-namespace CommitGenerator.Core;
+namespace CommitGenerator.Core.Messages;
 
 /// <summary>
 /// Checks a commit message against the Conventional Commits and commitlint conventions.
